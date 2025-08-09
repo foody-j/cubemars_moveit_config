@@ -1,0 +1,9 @@
+# Default initial positions for my_robot's ros2_control fake system
+
+initial_positions:
+  link1_1_joint: 0
+  link2_1_joint: 0
+  link3_1_joint: 0
+  link4_1_joint: 0
+  link5_1_joint: 0
+  link6_1_joint: 0

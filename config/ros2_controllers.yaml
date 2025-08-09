@@ -1,0 +1,28 @@
+# This file is a part of my_robot_moveit_config
+# It is used for the MoveIt demo with ros2_control
+controller_manager:
+  ros__parameters:
+    update_rate: 100  # Hz
+
+    # 컨트롤러 목록을 여기에 정의합니다.
+    my_robot_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+# 컨트롤러별 설정
+my_robot_controller:
+  ros__parameters:
+    joints:
+      - link1_1_joint
+      - link2_1_joint
+      - link3_1_joint
+      - link4_1_joint
+      - link5_1_joint
+      - link6_1_joint
+    command_interfaces:
+      - position
+    state_interfaces:
+      - position
+      - velocity
